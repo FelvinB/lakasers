@@ -1,5 +1,5 @@
 import Image from "next/image";
-import LoginModal from "./components/Login";
+import LoginModal from "./components/LoginModal";
 
 export default function Home() {
   return (
